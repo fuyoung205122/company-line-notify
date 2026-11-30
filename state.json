@@ -1,10 +1,10 @@
 {
-  "is_covered": false,
-  "last_rain_time": null,
+  "is_covered": true,
+  "last_rain_time": "2026-11-30 08:37:25",
   "last_reset_date": "2026-11-30",
-  "total_runs": 660,
-  "successful_runs": 660,
-  "last_success_time": "2026-11-30 08:07:25",
+  "total_runs": 661,
+  "successful_runs": 661,
+  "last_success_time": "2026-11-30 08:37:25",
   "last_status": "normal",
-  "last_rain_timestamp": null
+  "last_rain_timestamp": 1795999045.813527
 }
