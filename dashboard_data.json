@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-18 14:07:31",
+  "last_update": "2026-12-18 14:37:30",
   "is_covered": false,
   "rainfall": "0.0 mm",
   "radar_pixels": 0,
@@ -14,11 +14,11 @@
   ],
   "system_status": "normal",
   "error_message": "",
-  "execution_duration_sec": 5.75,
-  "github_run_id": "50237394428",
-  "total_runs": 28,
-  "successful_runs": 28,
+  "execution_duration_sec": 6.18,
+  "github_run_id": "50241424994",
+  "total_runs": 29,
+  "successful_runs": 29,
   "success_rate": "100.0%",
-  "last_success_time": "2026-12-18 14:07:31",
+  "last_success_time": "2026-12-18 14:37:30",
   "last_rain_time": null
 }
