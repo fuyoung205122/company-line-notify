@@ -1,21 +1,24 @@
 {
-  "last_update": "2026-12-23 16:37:45",
-  "is_covered": true,
+  "last_update": "2026-12-23 17:07:33",
+  "is_covered": false,
   "rainfall": "0.0 mm",
-  "radar_pixels": 165,
-  "max_dbz": 30,
+  "radar_pixels": 0,
+  "max_dbz": 0,
   "weather_description": "陰",
   "source": "中央氣象署 (安南站)",
   "reasons": [
-    "☑ 雷達回波達標 (165點)"
+    "☑ 測站無雨",
+    "☑ 雷達回波無雲層接近",
+    "☑ 已連續 20 分鐘無降雨",
+    "因此滿足解除加蓋條件"
   ],
   "system_status": "normal",
   "error_message": "",
-  "execution_duration_sec": 2.98,
-  "github_run_id": "51288384991",
-  "total_runs": 30,
-  "successful_runs": 30,
+  "execution_duration_sec": 4.68,
+  "github_run_id": "51293957039",
+  "total_runs": 31,
+  "successful_runs": 31,
   "success_rate": "100.0%",
-  "last_success_time": "2026-12-23 16:37:45",
-  "last_rain_time": "2026-12-23 16:37:45"
+  "last_success_time": "2026-12-23 17:07:33",
+  "last_rain_time": null
 }
