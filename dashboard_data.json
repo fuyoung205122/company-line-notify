@@ -1,21 +1,24 @@
 {
-  "last_update": "2026-12-29 19:07:29",
-  "is_covered": true,
+  "last_update": "2026-12-30 07:37:37",
+  "is_covered": false,
   "rainfall": "0.0 mm",
-  "radar_pixels": 202,
-  "max_dbz": 30,
+  "radar_pixels": 0,
+  "max_dbz": 0,
   "weather_description": "多雲",
   "source": "中央氣象署 (安南站)",
   "reasons": [
-    "☑ 雷達回波達標 (202點)"
+    "☑ 雨量 = 0",
+    "☑ 雷達回波低於門檻",
+    "☑ dBZ 低於門檻",
+    "因此判定暫不需加蓋"
   ],
   "system_status": "normal",
   "error_message": "",
-  "execution_duration_sec": 6.97,
-  "github_run_id": "52507398003",
-  "total_runs": 107,
-  "successful_runs": 107,
+  "execution_duration_sec": 6.24,
+  "github_run_id": "52638294174",
+  "total_runs": 108,
+  "successful_runs": 108,
   "success_rate": "100.0%",
-  "last_success_time": "2026-12-29 19:07:29",
-  "last_rain_time": "2026-12-29 19:07:29"
+  "last_success_time": "2026-12-30 07:37:37",
+  "last_rain_time": null
 }
