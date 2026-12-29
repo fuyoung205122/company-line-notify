@@ -1,21 +1,21 @@
 {
-  "last_update": "2026-12-29 07:37:30",
+  "last_update": "2026-12-29 08:07:37",
   "is_covered": true,
   "rainfall": "0.0 mm",
-  "radar_pixels": 304,
+  "radar_pixels": 388,
   "max_dbz": 30,
   "weather_description": "陰",
   "source": "中央氣象署 (安南站)",
   "reasons": [
-    "☑ 雷達回波達標 (304點)"
+    "☑ 雷達回波達標 (388點)"
   ],
   "system_status": "normal",
   "error_message": "",
-  "execution_duration_sec": 6.42,
-  "github_run_id": "52409816987",
-  "total_runs": 84,
-  "successful_runs": 84,
+  "execution_duration_sec": 3.44,
+  "github_run_id": "52414111143",
+  "total_runs": 85,
+  "successful_runs": 85,
   "success_rate": "100.0%",
-  "last_success_time": "2026-12-29 07:37:30",
-  "last_rain_time": "2026-12-29 07:37:30"
+  "last_success_time": "2026-12-29 08:07:37",
+  "last_rain_time": "2026-12-29 08:07:37"
 }
